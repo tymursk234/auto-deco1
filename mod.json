@@ -1,0 +1,40 @@
+{
+	"geode": "4.10.0",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "twojnick.ai-auto-deco",
+	"name": "AI Auto Deco",
+	"version": "v1.0.0",
+	"developer": "twojnick",
+	"description": "Dekoruje poziom w edytorze na podstawie opisu (promptu) przy użyciu AI.",
+	"settings": {
+		"api-key": {
+			"type": "string",
+			"name": "Klucz API Anthropic",
+			"description": "Klucz z console.anthropic.com (zaczyna się od sk-ant-).",
+			"default": ""
+		},
+		"model": {
+			"type": "string",
+			"name": "Model",
+			"default": "claude-sonnet-5-5"
+		},
+		"allowed-ids": {
+			"type": "string",
+			"name": "Dozwolone ID obiektów dekoracji",
+			"description": "Oddzielone przecinkami. Dopisz własne ID dekoracji.",
+			"default": "1,40"
+		},
+		"max-objects": {
+			"type": "int",
+			"name": "Maks. liczba nowych obiektów",
+			"default": 300,
+			"min": 10,
+			"max": 1500
+		}
+	}
+}
